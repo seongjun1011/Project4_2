@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="30dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="동물 선택하기"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp"/>
+
+    <CheckBox
+        android:id="@+id/cb_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="시작함"
+        android:textSize="18sp" />
+
+    <LinearLayout
+        android:id="@+id/layout_select"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="invisible"
+        android:layout_marginTop="10dp">
+
+        <RadioGroup
+            android:id="@+id/rg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+            <RadioButton android:id="@+id/rb_dog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="강아지"/>
+            <RadioButton android:id="@+id/rb_cat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="고양이"/>
+            <RadioButton android:id="@+id/rb_rabbit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="토끼"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btn_ok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="선택 완료"
+            android:backgroundTint="#f8e8b4"
+            android:textColor="#020202"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/text_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:textSize="18sp"
+        android:text="결과가 여기에 표시됩니다."/>
+
+    <ImageView
+        android:id="@+id/imgv"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="fitCenter"/>
+
+</LinearLayout>
